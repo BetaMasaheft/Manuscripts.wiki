@@ -15,7 +15,15 @@ Also consider http://www.menestrel.fr/spip.php?rubrique694&lang=en
 |Staatsbibliothek Preußischer Kulturbesitz| |bm:Six1983VOHD4; bm:Six1994VOHD6; bm:Six1999VOHD3; bm:Six2001Neuerwerbung; bm:Six2003Neuerwerbung; bm:Six2005Geschenk (all describing different mss) | ? | not started |
 |Staatsbibliothek Preußischer Kulturbesitz| Tanasee microfilms |bm:Hammerschmidt1973Tanasee; bm:Hammerschmidt1977Tanasee; bm:Six1999VOHD3 (all describing different mss) | ? | not started |
 |Universitätsbibliothek Frankfurt am Main|  | bm:Goldschmidt1897catalogue http://sammlungen.ub.uni-frankfurt.de/kataloge/content/pageview/1551838 (all mss digitalized); bm:Six1994VOHD6 (describing different mss)|  | not started |
-|   |  |   |  |  |
+|Accademia Nazionale dei Lincei|Fondo Conti Rossini| bm:Strelcyn1976Catalogue | ? | not started |
+|Bibliothèque nationale de France| Fonds Mondon-Vidailhet | bm:Chaine1913Mondon | ? |not started |
+|Bibliothèque nationale de France| Fonds Griaule | bm:Grebaut1938GriauleI; bm:Grebaut1941GriauleII; bm:Grebaut1944GriauleII; bm:Strelcyn1954Griaule | ? |not started |
+|British Library| Add. (between 1877 and 1978)| bm:Strelcyn1978BritishLibrary          | ? |  not started |
+|Biblioteca apostolica Vaticana| Fondo Cerulli |  bm:Raineri2004CerulliEtiopici |  ? | not started |
+|Biblioteca Medicea Laurenziana (Florence) |  | bm:Marrassini1986Laurenziana; bm:Marrassini1987manoscrittietiopici| ? | not started |
+|  Österreichische Nationalbibliothek (Wien) |  | bm:Rhodokanakis1906Handschriften  | ? | not started |
+| Bibliothèque Royale Albert Ier (Bruxelles)  |  | bm:Cerulli1954BibiothequeRoyale; bm:Strelcyn1974BibliothequeRoyale  | ? | not started | 
+| Chester Beatty Library (Dublin)  |  |  bm:Cerulli1965ChesterBeatty | ? | not started |
 |   |  |   |  |  |
 |   |  |   |  |  |
 |   |  |   |  |  |
