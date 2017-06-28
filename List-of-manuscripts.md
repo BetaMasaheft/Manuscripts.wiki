@@ -11,6 +11,7 @@ Also consider http://www.menestrel.fr/spip.php?rubrique694&lang=en
 |Bodleian Library| |bm:Ullendorff1951Catalogue  | ? | in progress (Dorothea, records for all mss created) |
 |Bodleian Library| | bm:Dillmann1848Catalogus https://archive.org/details/CatalogiCodicumManuscriptorumBibliothP7|  | in progress (Dorothea) |
 | Inscriptions |  | bm:RIE1  | ? | in progress (Eugenia) |
+|Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk  |  | bm:Turaev1906rukopisi  |  | in progress (Denis) |
 |Bibliothèque nationale de France| Fonds d'Abbadie|bm:Abbadie1859Cat 	http://gallica.bnf.fr/ark:/12148/bpt6k1044499; bm:Chaine1912Catalogue https://archive.org/details/cataloguedesmanu00bibluoft; bm:ContiRossini1914Notice (all describe the same mss, bm:ContiRossini1914Notice should be used as reference)|  | not started |
 |Staatsbibliothek Preußischer Kulturbesitz| |bm:Dillmann1878Verzeichnis https://archive.org/details/diehandschriften03preu|  | not started |
 |Staatsbibliothek Preußischer Kulturbesitz| |bm:Six1983VOHD4; bm:Six1994VOHD6; bm:Six1999VOHD3; bm:Six2001Neuerwerbung; bm:Six2003Neuerwerbung; bm:Six2005Geschenk (all describing different mss) | ? | not started |
