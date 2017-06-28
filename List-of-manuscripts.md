@@ -24,7 +24,7 @@ Also consider http://www.menestrel.fr/spip.php?rubrique694&lang=en
 |  Österreichische Nationalbibliothek (Wien) |  | bm:Rhodokanakis1906Handschriften  | ? | not started |
 | Bibliothèque Royale Albert Ier (Bruxelles)  |  | bm:Cerulli1954BibiothequeRoyale; bm:Strelcyn1974BibliothequeRoyale  | ? | not started | 
 | Chester Beatty Library (Dublin)  |  |  bm:Cerulli1965ChesterBeatty | ? | not started |
-|   |  |   |  |  |
+| Inscriptions |  | bm:RIE1  | ? | in progress (Eugenia) |
 |   |  |   |  |  |
 |   |  |   |  |  |
 
