@@ -31,6 +31,10 @@ Also consider http://www.menestrel.fr/spip.php?rubrique694&lang=en
 
 
 ## Gadla Lalibala Manuscripts entered singularly
+Nafisa?
 
-
+## Digitized manuscripts 
+* not yet eleaborated ES mss.
+* Crummey manuscripts at University of Illinois?
+* https://www.academia.edu/24013825/Digitized_Ethiopian_manuscripts_online
 
