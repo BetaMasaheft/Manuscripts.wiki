@@ -10,3 +10,4 @@ http://pudl.princeton.edu/objects/7fd2dd40-5294-432f-996e-59b9e8ab5019
 * Virtual HMML https://www.vhmml.org/
 * http://www.tau.ac.il/~hacohen/Biblia.html
 * http://pudl.princeton.edu/objects/zc77sr50z
+* https://www.loc.gov/collections/manuscripts-in-st-catherines-monastery-mount-sinai/?fa=partof%3Amanuscripts+in+st.+catherine%27s+monastery%2C+mount+sinai%3A+microfilm+5015%3A+ethiopic
