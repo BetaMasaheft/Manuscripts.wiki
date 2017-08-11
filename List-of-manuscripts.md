@@ -9,7 +9,7 @@ Also consider http://www.menestrel.fr/spip.php?rubrique694&lang=en
 |British Library|Oriental and Add.  | bm:Wright1877BM https://archive.org/details/catalogueofethio00brituoft|  | in progress (Eugenia) |
 |British Library| Add.| bm:Dillmann1847BM           https://books.google.de/books?id=awMJjwEACAAJ |  |  in progress (Massimo, records for all mss created) |
 |Bodleian Library| |bm:Ullendorff1951Catalogue  | ? | in progress (Dorothea, records for all mss created) |
-|Bodleian Library| | bm:Dillmann1848Catalogus https://archive.org/details/CatalogiCodicumManuscriptorumBibliothP7|  | in progress (Dorothea) |
+|Bodleian Library| | bm:Dillmann1848Catalogus https://archive.org/details/CatalogiCodicumManuscriptorumBibliothP7|  | records for all mss created (Dorothea) |
 | Inscriptions |  | bm:RIE1  | ? | in progress (Eugenia) |
 |Institut Vostočnyh Rukopisej Rossijskoj Akademii Nauk  |  | bm:Turaev1906rukopisi  |  | in progress (Denis) |
 |Bibliothèque nationale de France| Fonds d'Abbadie|bm:Abbadie1859Cat 	http://gallica.bnf.fr/ark:/12148/bpt6k1044499; bm:Chaine1912Catalogue https://archive.org/details/cataloguedesmanu00bibluoft; bm:ContiRossini1914Notice (all describe the same mss, bm:ContiRossini1914Notice should be used as reference)|  | not started |
