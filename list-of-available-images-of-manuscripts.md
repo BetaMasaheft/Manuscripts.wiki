@@ -1,3 +1,4 @@
+* [ethiopian manuscripts imaging project](http://www.vhmml.us/vivarium/sgd.htm)
 * [Frankfurt Library](http://sammlungen.ub.uni-frankfurt.de/msorient/content/titleinfo/5413170)
 * [Bibliothèque nationale de France](http://www.bnf.fr/en/collections_and_services/orient_eng/s.orient_manuscripts.html?first_Art=non)
 * british library Endangered Archives: http://eap.bl.uk/database/collections.a4d
