@@ -1,6 +1,6 @@
 This is a very incomplete list of the institutions holding Ethiopian manuscripts and the catalogues describing them, in suggested order of priority (starting with those we are already working on).
 
-Also consider http://www.menestrel.fr/spip.php?rubrique694&lang=en
+## More complete list here: http://www.menestrel.fr/spip.php?rubrique694&lang=en
 
 | Institution| Collection | Catalogue (zotero tag) and link to digital copy| copyright information| current status |
 | ------------- | ------------- |------------- |------------- |------------- |
