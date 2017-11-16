@@ -1,16 +1,45 @@
-* [ethiopian manuscripts imaging project](http://www.vhmml.us/vivarium/sgd.htm)
-* [Frankfurt Library](http://sammlungen.ub.uni-frankfurt.de/msorient/content/titleinfo/5413170)
-* [Bibliothèque nationale de France](http://www.bnf.fr/en/collections_and_services/orient_eng/s.orient_manuscripts.html?first_Art=non)
-* british library Endangered Archives: http://eap.bl.uk/database/collections.a4d
-* list of digitized manuscripts online https://www.academia.edu/24013825/Digitized_Ethiopian_manuscripts_online
-* To access the two, click on this link:
-http://pudl.princeton.edu/objects/7fd2dd40-5294-432f-996e-59b9e8ab5019
-* GUNDA GUNDE manuscripts http://digitalscholarship.utsc.utoronto.ca/projects/gg/islandora/object/gundagunde%3Apublic?display=list
-* DOMLIB http://mycms-vs03.rrz.uni-hamburg.de/domlib/content/main/manuscript/manuscript.xml
-* http://eap.bl.uk/database/results.a4d?projID=EAP704;r=41
-* Virtual HMML https://www.vhmml.org/
-* http://www.tau.ac.il/~hacohen/Biblia.html
-* http://pudl.princeton.edu/objects/zc77sr50z
-* https://www.loc.gov/collections/manuscripts-in-st-catherines-monastery-mount-sinai/?fa=partof%3Amanuscripts+in+st.+catherine%27s+monastery%2C+mount+sinai%3A+microfilm+5015%3A+ethiopic
-* [Staatsbibliothek Berlin Gəʿəz mss](http://digital.staatsbibliothek-berlin.de/suche?queryString=languages%3Agez&fulltext=&junction=&results_on_page=20&current_page=1&sort_on=relevance&sort_direction=desc)
-* Several mss of the Walters Art Museum: http://www.thedigitalwalters.org/01_ACCESS_WALTERS_MANUSCRIPTS.html
+* List of digitized manuscripts online maintained by Ted Erho:  https://www.academia.edu/24013825/Digitized_Ethiopian_manuscripts_online
+
+* [Ethiopian Manuscripts Imaging Project](http://www.vhmml.us/vivarium/sgd.htm)
+
+* [Virtual HMML](https://www.vhmml.org/)
+
+* [Universitätsbibliothek J. C. Senckenberg (Frankfurt a. M.)](http://sammlungen.ub.uni-frankfurt.de/msorient/nav/index/all)
+
+* [Bibliothèque nationale de France](http://archivesetmanuscrits.bnf.fr/):
+(Digitized manuscripts can be found by searching for "Éthiopien" or "Éthiopien d'Abbadie" and selecting "Documents numérisés")
+1. Abbadie
+1. Éthiopien 
+
+* Biblioteca Apostolica Vaticana:
+1. [Barb.or.2](https://digi.vatlib.it/view/MSS_Barb.or.2)
+1. [Borg.et.](https://digi.vatlib.it/mss/Borg.et)
+1. [Cerulli.et.](https://digi.vatlib.it/mss/Cerulli.et)
+1. [Vat.et.](https://digi.vatlib.it/mss/Vat.et)
+
+* [British Library Endangered Archives](http://eap.bl.uk/database/collections.a4d):
+1. [the library of Romanat Qeddus Mika'el (EAP254)](http://eap.bl.uk/project/EAP254/search)
+1. [Ethiopian manuscripts at the Institute of Ethiopian Studies](http://eap.bl.uk/project/EAP286/search)
+1. [Preserving the lay bet andemta: the Ethiopian intellectual legacy on the verge of extinction (EAP336)](http://eap.bl.uk/project/EAP336/search)
+1. [Safeguarding the Ethiopian Islamic heritage (EAP401)](http://eap.bl.uk/project/EAP401/search)
+1. [Documenting the written heritage of East Goğğam: a rich culture in jeopardy (EAP432)](http://eap.bl.uk/project/EAP432/search)
+1. [Digitisation of the endangered monastic archive at May Wäyni (Tigray, Ethiopia) (EAP526)](http://eap.bl.uk/project/EAP526/search)
+1. [Photographic preservation of the manuscript collection in the monastic church of Ewostatewos at Däbrä Särabi (Tigray, Ethiopia) (EAP340)](http://eap.bl.uk/project/EAP340/search)
+1. [Identifying endangered monastic collections in the Säharti and Enderta regions of Tigray (Ethiopia) (EAP357)](http://eap.bl.uk/project/EAP357/search)
+1. [The Melvin Seiden Award: Digitisation of the monastic archives of Marawe Krestos and Däbrä Abbay (Shire region, Tigray Province, Ethiopia)](http://eap.bl.uk/project/EAP704/search)
+
+* [Princeton University Digital Library](http://pudl.princeton.edu/results.php?v1=ethiopic&f1=kw&b1=AND&v2=&f2=kw&b2=AND&v3=&f3=kw&year=before&ed=&ld=&sort=score&rpp=10&view=pudlUI)
+
+* [Gunda Gunde Manuscripts](http://digitalscholarship.utsc.utoronto.ca/projects/gg/islandora/object/gundagunde%3Apublic?display=list)
+
+* [Ethio-SpaRe](http://mycms-vs03.rrz.uni-hamburg.de/domlib/content/main/manuscript/manuscript.xml)
+Manuscript descriptions publicly available
+
+* [Ethiopic Manuscripts in St. Catherine's Monastery, Mount Sinai](https://www.loc.gov/collections/manuscripts-in-st-catherines-monastery-mount-sinai/?fa=partof%3Amanuscripts+in+st.+catherine%27s+monastery%2C+mount+sinai%3A+microfilm+5015%3A+ethiopic)
+
+* [Staatsbibliothek zu Berlin](http://digital.staatsbibliothek-berlin.de/suche?queryString=languages%3Agez&fulltext=&junction=&results_on_page=20&current_page=1&sort_on=relevance&sort_direction=desc)
+
+* [Walters Art Museum](http://www.thedigitalwalters.org/01_ACCESS_WALTERS_MANUSCRIPTS.html)
+
+Digitized editions: 
+* [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
