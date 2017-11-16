@@ -41,5 +41,7 @@ Manuscript descriptions publicly available
 
 * [Walters Art Museum](http://www.thedigitalwalters.org/01_ACCESS_WALTERS_MANUSCRIPTS.html)
 
+*[Bayerische Staatsbibliothek](https://www.digitale-sammlungen.de/index.html?c=kurzauswahl&l=de&adr=daten.digitale-sammlungen.de/~db/ausgaben/gesamt_ausgabe.html?projekt=1237542841&recherche=ja&ordnung=sig)
+
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
