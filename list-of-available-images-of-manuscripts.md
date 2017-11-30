@@ -41,7 +41,9 @@ Manuscript descriptions publicly available
 
 * [Walters Art Museum](http://www.thedigitalwalters.org/01_ACCESS_WALTERS_MANUSCRIPTS.html)
 
-*[Bayerische Staatsbibliothek](https://www.digitale-sammlungen.de/index.html?c=kurzauswahl&l=de&adr=daten.digitale-sammlungen.de/~db/ausgaben/gesamt_ausgabe.html?projekt=1237542841&recherche=ja&ordnung=sig)
+* [Bayerische Staatsbibliothek](https://www.digitale-sammlungen.de/index.html?c=kurzauswahl&l=de&adr=daten.digitale-sammlungen.de/~db/ausgaben/gesamt_ausgabe.html?projekt=1237542841&recherche=ja&ordnung=sig)
+
+* [Uppsala University Library](http://www.alvin-portal.org/alvin/resultList.jsf?aq=%5B%5B%7B%22RES%22%3A%22text+OR+text_manuscript%22%7D%2C%7B%22A_FQ%22%3A%22ethiopic%22%7D%2C%7B%22MANUSCRIPT_bool%22%3A%22true%22%7D%5D%5D&p=1&sortString=relevance_sort_desc&aqe=%5B%5D&af=%5B%22alpha3_facet%3Agez%22%5D&searchType=EXTENDED&noOfRows=10&fs=true&dswid=-6045)
 
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
