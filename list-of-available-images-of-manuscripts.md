@@ -47,5 +47,8 @@ Manuscript descriptions publicly available
 
 * [Universiteit Leiden, one manuscript, Or. 262](https://socrates.leidenuniv.nl/R/-?func=dbin-jump-full&object_id=2739511)
 
+* Musée Ethnographique de Genève:
+[ETHAF 045187](http://www.ville-ge.ch/meg/musinfo_public.php?id=045187), [ETHAF 030603](http://www.ville-ge.ch/meg/musinfo_public.php?id=030603)
+
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
