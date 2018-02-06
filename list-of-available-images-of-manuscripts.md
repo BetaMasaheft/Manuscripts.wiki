@@ -54,5 +54,7 @@ Manuscript descriptions publicly available
 
 * University of Chicago, The Goodspeed Manuscript Collection: 3 Ethiopic manuscripts digitized, select Ethiopia in ["Places of Origin or Association"](http://goodspeed.lib.uchicago.edu/browse/index.php?browsetype=browselocation&sort=asc)
 
+* Chicago Art Institute, one [Taʾamməra Māryām](http://www.artic.edu/aic/resources/resource/2621) digitized
+
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
