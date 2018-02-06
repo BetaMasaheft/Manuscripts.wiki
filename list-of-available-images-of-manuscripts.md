@@ -52,5 +52,7 @@ Manuscript descriptions publicly available
 
 * Birmingham, Mingana Collection: [Two Ethiopic manuscripts digitized](http://vmr.bham.ac.uk/Collections/Mingana/part/Other/)
 
+* University of Chicago, The Goodspeed Manuscript Collection: 3 Ethiopic manuscripts digitized, select Ethiopia in ["Places of Origin or Association"](http://goodspeed.lib.uchicago.edu/browse/index.php?browsetype=browselocation&sort=asc)
+
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
