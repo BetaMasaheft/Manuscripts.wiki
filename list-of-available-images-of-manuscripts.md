@@ -60,5 +60,7 @@ Manuscript descriptions publicly available
 
 * UCLA Library, [51 digitized manuscripts](http://digital2.library.ucla.edu/viewItem.do?ark=21198/zz0009gx3x)
 
+* The Metropolitan Museum: One [ʾArgānona Māryām](https://www.metmuseum.org/art/collection/search/733038) digitized (click on "Additional Images"), 3 magical scrolls:  [95.66](https://www.metmuseum.org/art/collection/search/307601?rpp=20&pg=2&rndkey=20140328&ao=on&ft=*&where=Ethiopia&pos=27), [2011.377](https://www.metmuseum.org/art/collection/search/320635?rpp=20&pg=1&rndkey=20140328&ao=on&ft=*&where=Ethiopia&pos=9), [2012.5](https://www.metmuseum.org/art/collection/search/320962?rpp=20&pg=2&rndkey=20140328&ao=on&ft=*&where=Ethiopia&pos=32).
+
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
