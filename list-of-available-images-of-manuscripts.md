@@ -58,5 +58,7 @@ Manuscript descriptions publicly available
 
 * Michigan State Library, one Fətḥa Nagaśt, [Ms. 306](http://archive.lib.msu.edu/DMC/Africana/Fetha/feth.pdf), digitized in the [Africana collection](https://lib.msu.edu/branches/dmc/collectionbrowse/?coll=69&par=)
 
+* UCLA Library, [51 digitized manuscripts](http://digital2.library.ucla.edu/viewItem.do?ark=21198/zz0009gx3x)
+
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
