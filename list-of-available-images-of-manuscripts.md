@@ -56,5 +56,7 @@ Manuscript descriptions publicly available
 
 * Chicago Art Institute, one [Taʾamməra Māryām](http://www.artic.edu/aic/resources/resource/2621) digitized
 
+* Michigan State Library, one Fətḥa Nagaśt, [Ms. 306](http://archive.lib.msu.edu/DMC/Africana/Fetha/feth.pdf), digitized in the [Africana collection](https://lib.msu.edu/branches/dmc/collectionbrowse/?coll=69&par=)
+
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
