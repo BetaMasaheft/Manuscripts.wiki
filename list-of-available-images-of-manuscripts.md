@@ -16,6 +16,7 @@
 1. [Borg.et.](https://digi.vatlib.it/mss/Borg.et)
 1. [Cerulli.et.](https://digi.vatlib.it/mss/Cerulli.et)
 1. [Vat.et.](https://digi.vatlib.it/mss/Vat.et)
+1. [Raineri](https://digi.vatlib.it/mss/Raineri)
 
 * [British Library Endangered Archives](http://eap.bl.uk/database/collections.a4d):
 1. [the library of Romanat Qeddus Mika'el (EAP254)](http://eap.bl.uk/project/EAP254/search)
