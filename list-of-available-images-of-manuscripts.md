@@ -18,6 +18,9 @@
 1. [Vat.et.](https://digi.vatlib.it/mss/Vat.et)
 1. [Raineri](https://digi.vatlib.it/mss/Raineri)
 
+* [British Library](http://www.bl.uk/manuscripts/Default.aspx)
+(Digitising of Wright's catalogue in progress, search for keyword "ethiopic")
+
 * [British Library Endangered Archives](http://eap.bl.uk/database/collections.a4d):
 1. [the library of Romanat Qeddus Mika'el (EAP254)](http://eap.bl.uk/project/EAP254/search)
 1. [Ethiopian manuscripts at the Institute of Ethiopian Studies](http://eap.bl.uk/project/EAP286/search)
