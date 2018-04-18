@@ -6,10 +6,11 @@
 
 * [Universitätsbibliothek J. C. Senckenberg (Frankfurt a. M.)](http://sammlungen.ub.uni-frankfurt.de/msorient/nav/index/all)
 
-* [Bibliothèque nationale de France](http://archivesetmanuscrits.bnf.fr/):
-(Digitized manuscripts can be found by searching for "Éthiopien" or "Éthiopien d'Abbadie" and selecting "Documents numérisés")
+* [Bibliothèque nationale de France](http://archivesetmanuscrits.bnf.fr/pageCollections.html?col=1):
+(Browse collection down to Ethiopien and then click on sous dossiers)
 1. Abbadie
 1. Éthiopien 
+1. Harari
 
 * Biblioteca Apostolica Vaticana:
 1. [Barb.or.2](https://digi.vatlib.it/view/MSS_Barb.or.2)
