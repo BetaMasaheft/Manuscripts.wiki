@@ -34,7 +34,8 @@ This is a very incomplete list of the institutions holding Ethiopian manuscripts
 Nafisa?
 
 ## Digitized manuscripts 
-* not yet eleaborated ES mss.
+* not yet elaborated ES mss.
 * Crummey manuscripts at University of Illinois?
 * https://www.academia.edu/24013825/Digitized_Ethiopian_manuscripts_online
+* https://github.com/BetaMasaheft/Manuscripts/wiki/list-of-available-images-of-manuscripts
 
