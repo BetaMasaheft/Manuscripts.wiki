@@ -1,3 +1,5 @@
+This list aims at being a comprehensive resource for all available digitized Ethiopic manuscripts. This is only possible thanks to the contributions of many people. If you know about digitized manuscripts that are not listed here, or would like to correct anything, please contact us by writing a comment here or by sending an e-mail to a [team member of Beta maṣāḥəft](https://www.betamasaheft.uni-hamburg.de/en/team.html). Thank you very much!
+
 * List of digitized manuscripts online maintained by Ted Erho:  https://www.academia.edu/24013825/Digitized_Ethiopian_manuscripts_online
 * [Ethiopian Manuscripts Imaging Project](http://www.vhmml.us/vivarium/sgd.htm)
 * [Virtual HMML](https://www.vhmml.org/)
