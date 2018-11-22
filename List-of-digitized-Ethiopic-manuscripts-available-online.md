@@ -53,3 +53,10 @@ Manuscript descriptions publicly available
 
 Digitized editions: 
 * [Biblia Veteris Testamenti Aethiopica](http://www.tau.ac.il/~hacohen/Biblia.html)
+
+Sophia Dege-Mueller wrote about overlaps between emml and eap
+https://github.com/BetaMasaheft/Documentation/issues/713
+
+Hi hi, yet another comment from me - yes, Steve keeps a list of the overlaps!
+There is however a completely different problem. The EA created their own reference numbers, which do not correspond to those that Steve originally gave them. He used the IES shelfmarks, and on his spreadsheet he keeps the corresponding EMML numbers, but the EA numbers are completely unrelated!
+So it would mean that whoever would be doing this task, would really have to compare the data from the spreadsheet with the pictures on EA and than create the link for beta masaheft's EMML entries.
