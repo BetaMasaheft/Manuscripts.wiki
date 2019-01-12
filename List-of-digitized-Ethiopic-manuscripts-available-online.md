@@ -50,6 +50,8 @@ Manuscript descriptions publicly available
 * The Metropolitan Museum: One [ʾArgānona Māryām](https://www.metmuseum.org/art/collection/search/733038) digitized (click on "Additional Images"), 3 magical scrolls:  [95.66](https://www.metmuseum.org/art/collection/search/307601?rpp=20&pg=2&rndkey=20140328&ao=on&ft=*&where=Ethiopia&pos=27), [2011.377](https://www.metmuseum.org/art/collection/search/320635?rpp=20&pg=1&rndkey=20140328&ao=on&ft=*&where=Ethiopia&pos=9), [2012.5](https://www.metmuseum.org/art/collection/search/320962?rpp=20&pg=2&rndkey=20140328&ao=on&ft=*&where=Ethiopia&pos=32).
 * University of Leicester (http://specialcollections.le.ac.uk/digital/collection/p15407coll6/id/19845)
 * Greek and Armenian Patriarchates in Jerusalem: MicrofiLM-5017: Ethiopic [21 digitized manuscripts](https://www.loc.gov/search/?fa=partof:manuscripts+in+the+libraries+of+the+greek+and+armenian+patriarchates+in+jerusalem:+microfilm+5017:+ethiopic&q=ethiopic&st=gallery)
+* Minneapolis Institute of Art: [One illuminated album](https://artstories.artsmia.org/#/stories/316)
+
 
 
 
