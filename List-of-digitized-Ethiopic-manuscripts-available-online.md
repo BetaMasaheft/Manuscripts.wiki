@@ -51,7 +51,7 @@ Manuscript descriptions publicly available
 * University of Leicester (http://specialcollections.le.ac.uk/digital/collection/p15407coll6/id/19845)
 * Greek and Armenian Patriarchates in Jerusalem: MicrofiLM-5017: Ethiopic [21 digitized manuscripts](https://www.loc.gov/search/?fa=partof:manuscripts+in+the+libraries+of+the+greek+and+armenian+patriarchates+in+jerusalem:+microfilm+5017:+ethiopic&q=ethiopic&st=gallery)
 * Minneapolis Institute of Art: [One illuminated album](https://artstories.artsmia.org/#/stories/316)
-
+* Pontifical Gregorian University: [One digitized manuscript, containing homilies, monastic rules and hagiographic texts](http://digipoint.unigre.it/pubblicazioni/Dolfin/Manoscritto%20Fondo%20Vedovato/index.html#1), can be accessed through "Rare Books" in the main menu of http://digipoint.unigre.it/
 
 
 
