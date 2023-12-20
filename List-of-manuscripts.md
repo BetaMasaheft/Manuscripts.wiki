@@ -25,10 +25,10 @@ This is a very incomplete list of the institutions holding Ethiopian manuscripts
 |Biblioteca Medicea Laurenziana (Florence) |  | bm:Marrassini1986Laurenziana; <br/>bm:Marrassini1987manoscrittietiopici| done | ? | 
 |Österreichische Nationalbibliothek (Wien) |  | bm:Rhodokanakis1906Handschriften  | done | ? | d
 |Bibliothèque Royale Albert Ier (Bruxelles)  |  | bm:Cerulli1954BibiothequeRoyale; <br/>bm:Strelcyn1974BibliothequeRoyale  | not started |  ? | 
-|Chester Beatty Library (Dublin)  |  |  bm:Cerulli1965ChesterBeatty | not started | ? | 
+|Chester Beatty Library (Dublin)  |  |  bm:Cerulli1965ChesterBeatty | stubs | ? | 
+|BFBS (Cambridge) |  |  bm:Falivene1982Catalogue bm:Platt1823Catalogue bm:Cowley1982BBS <br/> digitized by EMIP |  |  |
+|Ambrosiana (Milan)   |  |  bm:Galbiati1963Ambrosiana bm:Lusini1999Ambrosiana | done|  |
 |   |  |   |  |  |
-|   |  |   |  |  |
-
 
 ## Gadla Lalibala Manuscripts entered singularly
 Nafisa?
