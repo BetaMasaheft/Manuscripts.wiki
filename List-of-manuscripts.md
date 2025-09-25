@@ -17,7 +17,7 @@ This is a very incomplete list of the institutions holding Ethiopian manuscripts
 |Staatsbibliothek Preußischer Kulturbesitz| |bm:Six1983VOHD4; bm:Six1994VOHD6; bm:Six1999VOHD3;<br/> bm:Six2001Neuerwerbung; bm:Six2003Neuerwerbung; <br/> bm:Six2005Geschenk <br/>(all describing different mss) |not started | ? | 
 |Staatsbibliothek Preußischer Kulturbesitz| Tanasee microfilms |bm:Hammerschmidt1973Tanasee; <br/>bm:Hammerschmidt1977Tanasee; <br/>bm:Six1999VOHD3 (all describing different mss) |not started | ? | 
 |Universitätsbibliothek Frankfurt am Main|  | bm:Goldschmidt1897catalogue <br/>http://sammlungen.ub.uni-frankfurt.de/kataloge/content/pageview/1551838 <br/>(all mss digitalized); <br/>bm:Six1994VOHD6 (describing different mss)| stubs |  |
-|Accademia Nazionale dei Lincei|Fondo Conti Rossini| bm:Strelcyn1976Catalogue | not started | ? | 
+|Accademia Nazionale dei Lincei|Fondo Conti Rossini| bm:Strelcyn1976Catalogue | Carsten | ? | 
 |Bibliothèque nationale de France| Fonds Mondon-Vidailhet | bm:Chaine1913Mondon | not started | ? |
 |Bibliothèque nationale de France| Fonds Griaule | bm:Grebaut1938GriauleI;<br/> bm:Grebaut1941GriauleII; <br/>bm:Grebaut1944GriauleII; <br/>bm:Strelcyn1954Griaule | not started | ? |
 |British Library| Add. (between 1877 and 1978)| bm:Strelcyn1978BritishLibrary          | almost done | Carsten | 
