@@ -20,7 +20,7 @@ This is a very incomplete list of the institutions holding Ethiopian manuscripts
 |Accademia Nazionale dei Lincei|Fondo Conti Rossini| bm:Strelcyn1976Catalogue | Carsten | ? | 
 |Bibliothèque nationale de France| Fonds Mondon-Vidailhet | bm:Chaine1913Mondon | not started | ? |
 |Bibliothèque nationale de France| Fonds Griaule | bm:Grebaut1938GriauleI;<br/> bm:Grebaut1941GriauleII; <br/>bm:Grebaut1944GriauleII; <br/>bm:Strelcyn1954Griaule | not started | ? |
-|British Library| Add. (between 1877 and 1978)| bm:Strelcyn1978BritishLibrary          | almost done | Carsten | 
+|British Library| Add. (between 1877 and 1978)| bm:Strelcyn1978BritishLibrary          | done | Carsten | 
 |Biblioteca apostolica Vaticana| Fondo Cerulli |  bm:Raineri2004CerulliEtiopici | not started |  ? | 
 |Biblioteca Medicea Laurenziana (Florence) |  | bm:Marrassini1986Laurenziana; <br/>bm:Marrassini1987manoscrittietiopici| done | ? | 
 |Österreichische Nationalbibliothek (Wien) |  | bm:Rhodokanakis1906Handschriften  | done | ? | d
